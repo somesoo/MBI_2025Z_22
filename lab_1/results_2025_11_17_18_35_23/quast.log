@@ -1,0 +1,114 @@
+/quast-5.3.0/quast.py -R GCF_001506885.1_ASM150688v1_genomic.fna wynik.dnaasm
+
+Version: 5.3.0
+
+System information:
+  OS: Linux-6.16.10-200.fc42.x86_64-x86_64-with-glibc2.35 (linux_64)
+  Python version: 3.10.12
+  CPUs number: 8
+
+Started: 2025-11-17 18:35:23
+
+Logging to /tmp/quast_results/results_2025_11_17_18_35_23/quast.log
+NOTICE: Maximum number of threads is set to 2 (use --threads option to set it manually)
+
+CWD: /tmp
+Main parameters: 
+  MODE: default, threads: 2, min contig length: 500, min alignment length: 65, min alignment IDY: 95.0, \
+  ambiguity: one, min local misassembly length: 200, min extensive misassembly length: 1000
+
+Reference:
+  /tmp/GCF_001506885.1_ASM150688v1_genomic.fna ==> GCF_001506885.1_ASM150688v1_genomic
+
+Contigs:
+  Pre-processing...
+  wynik.dnaasm ==> wynik.dnaasm
+
+2025-11-17 18:35:24
+Running Basic statistics processor...
+  Reference genome:
+    GCF_001506885.1_ASM150688v1_genomic.fna, length = 1640646, num fragments = 1, GC % = 30.30
+  Contig files: 
+    wynik.dnaasm
+  Calculating N50 and L50...
+    wynik.dnaasm, N50 = 55094, L50 = 17, auN = 88019.4, Total length = 3265859, GC % = 30.30, # N's per 100 kbp =  0.00
+  Drawing Nx plot...
+    saved to /tmp/quast_results/results_2025_11_17_18_35_23/basic_stats/Nx_plot.pdf
+  Drawing NGx plot...
+    saved to /tmp/quast_results/results_2025_11_17_18_35_23/basic_stats/NGx_plot.pdf
+  Drawing cumulative plot...
+    saved to /tmp/quast_results/results_2025_11_17_18_35_23/basic_stats/cumulative_plot.pdf
+  Drawing GC content plot...
+    saved to /tmp/quast_results/results_2025_11_17_18_35_23/basic_stats/GC_content_plot.pdf
+  Drawing wynik.dnaasm GC content plot...
+    saved to /tmp/quast_results/results_2025_11_17_18_35_23/basic_stats/wynik.dnaasm_GC_content_plot.pdf
+Done.
+
+2025-11-17 18:35:24
+Running Contig analyzer...
+  wynik.dnaasm
+  Logging to files /tmp/quast_results/results_2025_11_17_18_35_23/contigs_reports/contigs_report_wynik-dnaasm.stdout and contigs_report_wynik-dnaasm.stderr...
+  Aligning contigs to the reference
+  /quast-5.3.0/quast_libs/minimap2/minimap2 -c -x asm10 -B5 -O4,16 --no-long-join \
+  -r 200 -N 50 -s 65 -z 200 --mask-level 0.9 --min-occ 200 -g 2500 --score-N 2 --cs \
+  -t 2 quast_results/results_2025_11_17_18_35_23/quast_corrected_input/GCF_001506885.1_ASM150688v1_genomic.fna \
+  quast_results/results_2025_11_17_18_35_23/quast_corrected_input/wynik-dnaasm > quast_results/results_2025_11_17_18_35_23/contigs_reports/minimap_output/wynik-dnaasm.coords_tmp \
+  2>> quast_results/results_2025_11_17_18_35_23/contigs_reports/contigs_report_wynik-dnaasm.stderr
+  Analysis is finished.
+
+  Creating total report...
+    saved to /tmp/quast_results/results_2025_11_17_18_35_23/contigs_reports/misassemblies_report.txt, misassemblies_report.tsv, and misassemblies_report.tex
+  Transposed version of total report...
+    saved to /tmp/quast_results/results_2025_11_17_18_35_23/contigs_reports/transposed_report_misassemblies.txt, transposed_report_misassemblies.tsv, and transposed_report_misassemblies.tex
+  Creating total report...
+    saved to /tmp/quast_results/results_2025_11_17_18_35_23/contigs_reports/unaligned_report.txt, unaligned_report.tsv, and unaligned_report.tex
+  Drawing misassemblies by types plot...
+    saved to /tmp/quast_results/results_2025_11_17_18_35_23/contigs_reports/misassemblies_plot.pdf
+  Drawing misassemblies FRCurve plot...
+    saved to /tmp/quast_results/results_2025_11_17_18_35_23/contigs_reports/misassemblies_frcurve_plot.pdf
+Done.
+
+2025-11-17 18:35:25
+Running NA-NGA calculation...
+  wynik.dnaasm, Largest alignment = 279529, NA50 = 55094, NGA50 = 85827, LA50 = 17, LGA50 = 5
+  Drawing cumulative plot...
+    saved to /tmp/quast_results/results_2025_11_17_18_35_23/aligned_stats/cumulative_plot.pdf
+  Drawing NAx plot...
+    saved to /tmp/quast_results/results_2025_11_17_18_35_23/aligned_stats/NAx_plot.pdf
+  Drawing NGAx plot...
+    saved to /tmp/quast_results/results_2025_11_17_18_35_23/aligned_stats/NGAx_plot.pdf
+Done.
+
+2025-11-17 18:35:25
+Running Genome analyzer...
+  NOTICE: No file with genomic features were provided. Use the --features option if you want to specify it.
+
+  NOTICE: No file with operons were provided. Use the -O option if you want to specify it.
+  wynik.dnaasm
+  Analysis is finished.
+  Skipping drawing Genome fraction, % histogram... (less than 2 columns histogram makes no sense)
+Done.
+
+NOTICE: Genes are not predicted by default. Use --gene-finding or --glimmer option to enable it.
+
+2025-11-17 18:35:26
+Creating large visual summaries...
+This may take a while: press Ctrl-C to skip this step..
+  1 of 2: Creating PDF with all tables and plots...
+  2 of 2: Creating Icarus viewers...
+Done
+
+2025-11-17 18:35:26
+RESULTS:
+  Text versions of total report are saved to /tmp/quast_results/results_2025_11_17_18_35_23/report.txt, report.tsv, and report.tex
+  Text versions of transposed total report are saved to /tmp/quast_results/results_2025_11_17_18_35_23/transposed_report.txt, transposed_report.tsv, and transposed_report.tex
+  HTML version (interactive tables and plots) is saved to /tmp/quast_results/results_2025_11_17_18_35_23/report.html
+  PDF version (tables and plots) is saved to /tmp/quast_results/results_2025_11_17_18_35_23/report.pdf
+  Icarus (contig browser) is saved to /tmp/quast_results/results_2025_11_17_18_35_23/icarus.html
+  Log is saved to /tmp/quast_results/results_2025_11_17_18_35_23/quast.log
+
+Finished: 2025-11-17 18:35:26
+Elapsed time: 0:00:03.106473
+NOTICEs: 4; WARNINGs: 0; non-fatal ERRORs: 0
+
+Thank you for using QUAST!

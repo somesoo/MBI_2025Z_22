@@ -1,0 +1,55 @@
+Assembly	wynik.dnaasm
+# contigs (>= 0 bp)	269
+# contigs (>= 1000 bp)	105
+# contigs (>= 5000 bp)	86
+# contigs (>= 10000 bp)	66
+# contigs (>= 25000 bp)	40
+# contigs (>= 50000 bp)	22
+Total length (>= 0 bp)	3282648
+Total length (>= 1000 bp)	3258081
+Total length (>= 5000 bp)	3194606
+Total length (>= 10000 bp)	3050827
+Total length (>= 25000 bp)	2557445
+Total length (>= 50000 bp)	1919086
+# contigs	117
+Largest contig	279529
+Total length	3265859
+Reference length	1640646
+GC (%)	30.30
+Reference GC (%)	30.30
+N50	55094
+NG50	85827
+N90	17906
+NG90	59867
+auN	88019.4
+auNG	175210.8
+L50	17
+LG50	5
+L90	58
+LG90	15
+# misassemblies	0
+# misassembled contigs	0
+Misassembled contigs length	0
+# local misassemblies	0
+# scaffold gap ext. mis.	0
+# scaffold gap loc. mis.	0
+# unaligned mis. contigs	0
+# unaligned contigs	0 + 0 part
+Unaligned length	0
+Genome fraction (%)	99.587
+Duplication ratio	1.999
+# N's per 100 kbp	0.00
+# mismatches per 100 kbp	0.09
+# indels per 100 kbp	0.03
+Largest alignment	279529
+Total aligned length	3265732
+NA50	55094
+NGA50	85827
+NA90	17906
+NGA90	59867
+auNA	88019.3
+auNGA	175210.6
+LA50	17
+LGA50	5
+LA90	58
+LGA90	15

@@ -1,0 +1,10 @@
+[M::mm_idx_gen::0.038*1.01] collected minimizers
+[M::mm_idx_gen::0.053*1.28] sorted minimizers
+[M::main::0.053*1.28] loaded/built the index for 1 target sequence(s)
+[M::mm_mapopt_update::0.056*1.26] mid_occ = 200
+[M::mm_idx_stat] kmer size: 19; skip: 19; is_hpc: 0; #seq: 1
+[M::mm_idx_stat::0.058*1.25] distinct minimizers: 163734 (99.63% are singletons); average occurrences: 1.005; average spacing: 9.969; total length: 1640646
+[M::worker_pipeline::0.336*1.80] mapped 117 sequences
+[M::main] Version: 2.28-r1209
+[M::main] CMD: /quast-5.3.0/quast_libs/minimap2/minimap2 -c -x asm10 -B5 -O4,16 --no-long-join -r 200 -N 50 -s 65 -z 200 --mask-level 0.9 --min-occ 200 -g 2500 --score-N 2 --cs -t 2 /tmp/quast_results/results_2025_11_17_18_35_23/quast_corrected_input/GCF_001506885.1_ASM150688v1_genomic.fna /tmp/quast_results/results_2025_11_17_18_35_23/quast_corrected_input/wynik-dnaasm
+[M::main] Real time: 0.339 sec; CPU: 0.609 sec; Peak RSS: 0.087 GB
