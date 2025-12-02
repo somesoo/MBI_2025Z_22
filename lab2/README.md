@@ -6,7 +6,7 @@
 Numer indeksu wzięty do obliczeń: *341208*
 341208 mod 150 = 108
 
-Wyrabi sekwencje o numerze 108 i zamieszczano ja w pojedynczym pliku `single_scaffold.fa`. Nastepnie plik zostal umieszczony w katalogu /tmp
+Wybrano sekwencje o numerze 108 i zamieszczano ją w pojedynczym pliku `single_scaffold.fa`. Nastepnie plik został umieszczony w katalogu /tmp.
 
 # 2.3 Maskowanie genomu
 Maskowanie zostalo wykonane przy pomocy ponizszego polecenia
@@ -142,7 +142,9 @@ Każdy wiersz mówi o:
 
 ## 2.4.2
 Do uzyskania liczby zdarzen typu expressed_sequeunce_match i protein_match wykorzystano polecenia:
+
 `cat HDID_scaffold0000108_length\=124930.gff | grep expressed_sequence_match | wc -l` -> wynik to 18
+
 `cat HDID_scaffold0000108_length\=124930.gff | grep protein_match | wc -l` -> wynik to 31
 
 expressed_sequence_match - pokazuje miejsca w genomie, do których pasują sekwencje pochodzące z RNA, czyli takie, które faktycznie są przepisywane w komórce.
