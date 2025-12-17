@@ -2,3 +2,8 @@ lab_1/artefakty/
 lab_1/dnaasm/
 MBI*.pdf
 .gitignore
+.venv
+lab_3/coriell*
+lab_3/chr1*
+lab_3/ref*
+lab_3/grch37.txt
